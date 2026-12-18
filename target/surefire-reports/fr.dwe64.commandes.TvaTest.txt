@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: fr.dwe64.commandes.TvaTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.276 s -- in fr.dwe64.commandes.TvaTest
